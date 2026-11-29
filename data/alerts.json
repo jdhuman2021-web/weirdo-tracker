@@ -1,6 +1,19 @@
 {
-  "timestamp": "2026-11-29T02:52:19.872214",
-  "total_alerts": 0,
+  "timestamp": "2026-11-29T11:33:57.420708",
+  "total_alerts": 2,
   "alerts_sent": 0,
-  "alerts": []
+  "alerts": [
+    {
+      "type": "WHALE",
+      "symbol": "VIBECOIN",
+      "vol_ratio": 5.68,
+      "score": 52
+    },
+    {
+      "type": "WHALE",
+      "symbol": "PIZZA",
+      "vol_ratio": 6.96,
+      "score": 20
+    }
+  ]
 }
