@@ -1,6 +1,19 @@
 {
-  "timestamp": "2026-11-30T11:07:26.779081",
-  "total_alerts": 0,
+  "timestamp": "2026-12-01T00:17:55.204057",
+  "total_alerts": 2,
   "alerts_sent": 0,
-  "alerts": []
+  "alerts": [
+    {
+      "type": "WHALE",
+      "symbol": "Buttcoin",
+      "vol_ratio": 3.98,
+      "score": 55
+    },
+    {
+      "type": "WHALE",
+      "symbol": "VIBECOIN",
+      "vol_ratio": 5.36,
+      "score": 52
+    }
+  ]
 }
