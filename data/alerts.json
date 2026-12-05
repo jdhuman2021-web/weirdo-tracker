@@ -1,19 +1,25 @@
 {
-  "timestamp": "2026-12-04T18:18:13.153662",
-  "total_alerts": 2,
+  "timestamp": "2026-12-05T01:15:35.016801",
+  "total_alerts": 3,
   "alerts_sent": 0,
   "alerts": [
     {
       "type": "WHALE",
-      "symbol": "snowball",
-      "vol_ratio": 22.08,
-      "score": 33
+      "symbol": "PUNCH",
+      "vol_ratio": 5.82,
+      "score": 60
     },
     {
       "type": "WHALE",
-      "symbol": "Jellybean",
-      "vol_ratio": 3.38,
-      "score": 25
+      "symbol": "VIBECOIN",
+      "vol_ratio": 3.54,
+      "score": 52
+    },
+    {
+      "type": "WHALE",
+      "symbol": "PIZZA",
+      "vol_ratio": 15.04,
+      "score": 30
     }
   ]
 }
