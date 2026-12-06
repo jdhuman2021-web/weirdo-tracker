@@ -1,13 +1,25 @@
 {
-  "timestamp": "2026-12-06T00:49:45.977290",
-  "total_alerts": 1,
+  "timestamp": "2026-12-06T08:35:42.866916",
+  "total_alerts": 3,
   "alerts_sent": 0,
   "alerts": [
     {
       "type": "WHALE",
-      "symbol": "testicle",
-      "vol_ratio": 3.91,
-      "score": 40
+      "symbol": "HODL",
+      "vol_ratio": 13.31,
+      "score": 55
+    },
+    {
+      "type": "WHALE",
+      "symbol": "VIBECOIN",
+      "vol_ratio": 12.08,
+      "score": 52
+    },
+    {
+      "type": "WHALE",
+      "symbol": "Rosie",
+      "vol_ratio": 18.56,
+      "score": 30
     }
   ]
 }
