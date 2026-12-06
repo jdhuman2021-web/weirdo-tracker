@@ -1,25 +1,37 @@
 {
-  "timestamp": "2026-12-06T08:35:42.866916",
-  "total_alerts": 3,
+  "timestamp": "2026-12-06T17:43:29.230074",
+  "total_alerts": 5,
   "alerts_sent": 0,
   "alerts": [
     {
       "type": "WHALE",
-      "symbol": "HODL",
-      "vol_ratio": 13.31,
+      "symbol": "MAX",
+      "vol_ratio": 6.02,
+      "score": 60
+    },
+    {
+      "type": "WHALE",
+      "symbol": "Buttcoin",
+      "vol_ratio": 4.08,
+      "score": 60
+    },
+    {
+      "type": "WHALE",
+      "symbol": "TripleT",
+      "vol_ratio": 5.21,
       "score": 55
     },
     {
       "type": "WHALE",
-      "symbol": "VIBECOIN",
-      "vol_ratio": 12.08,
-      "score": 52
+      "symbol": "Rosie",
+      "vol_ratio": 22.72,
+      "score": 30
     },
     {
       "type": "WHALE",
-      "symbol": "Rosie",
-      "vol_ratio": 18.56,
-      "score": 30
+      "symbol": "TERAFAB",
+      "vol_ratio": 4.42,
+      "score": 23
     }
   ]
 }
