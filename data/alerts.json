@@ -1,13 +1,31 @@
 {
-  "timestamp": "2026-12-08T06:53:59.677200",
-  "total_alerts": 1,
+  "timestamp": "2026-12-08T19:22:16.112705",
+  "total_alerts": 4,
   "alerts_sent": 0,
   "alerts": [
     {
       "type": "WHALE",
-      "symbol": "GOYIM",
-      "vol_ratio": 5.56,
-      "score": 20
+      "symbol": "MAX",
+      "vol_ratio": 5.41,
+      "score": 57
+    },
+    {
+      "type": "WHALE",
+      "symbol": "HODL",
+      "vol_ratio": 4.09,
+      "score": 55
+    },
+    {
+      "type": "WHALE",
+      "symbol": "PIZZA",
+      "vol_ratio": 15.16,
+      "score": 30
+    },
+    {
+      "type": "WHALE",
+      "symbol": "CHIBI",
+      "vol_ratio": 4.08,
+      "score": 25
     }
   ]
 }
