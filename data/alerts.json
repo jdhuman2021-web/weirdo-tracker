@@ -1,13 +1,19 @@
 {
-  "timestamp": "2026-12-09T04:17:59.592563",
-  "total_alerts": 1,
+  "timestamp": "2026-12-09T18:18:01.329739",
+  "total_alerts": 2,
   "alerts_sent": 0,
   "alerts": [
     {
       "type": "WHALE",
-      "symbol": "PUNCH",
-      "vol_ratio": 7.16,
-      "score": 55
+      "symbol": "TripleT",
+      "vol_ratio": 6.06,
+      "score": 45
+    },
+    {
+      "type": "WHALE",
+      "symbol": "TERAFAB",
+      "vol_ratio": 5.34,
+      "score": 30
     }
   ]
 }
