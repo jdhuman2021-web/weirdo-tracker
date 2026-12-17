@@ -1,6 +1,19 @@
 {
-  "timestamp": "2026-12-17T18:57:42.118530",
-  "total_alerts": 0,
+  "timestamp": "2026-12-17T22:44:02.126416",
+  "total_alerts": 2,
   "alerts_sent": 0,
-  "alerts": []
+  "alerts": [
+    {
+      "type": "WHALE",
+      "symbol": "Jellybean",
+      "vol_ratio": 5.79,
+      "score": 25
+    },
+    {
+      "type": "WHALE",
+      "symbol": "Rosie",
+      "vol_ratio": 5.15,
+      "score": 25
+    }
+  ]
 }
