@@ -1,13 +1,19 @@
 {
-  "timestamp": "2026-12-17T06:56:30.751548",
-  "total_alerts": 1,
+  "timestamp": "2026-12-17T14:02:19.886837",
+  "total_alerts": 2,
   "alerts_sent": 0,
   "alerts": [
     {
       "type": "WHALE",
-      "symbol": "GOYIM",
-      "vol_ratio": 7.56,
-      "score": 30
+      "symbol": "Lobstar",
+      "vol_ratio": 8.47,
+      "score": 36
+    },
+    {
+      "type": "WHALE",
+      "symbol": "PIZZA",
+      "vol_ratio": 7.01,
+      "score": 25
     }
   ]
 }
