@@ -1,6 +1,19 @@
 {
-  "timestamp": "2026-12-18T07:51:52.019241",
-  "total_alerts": 0,
+  "timestamp": "2026-12-18T14:44:23.824290",
+  "total_alerts": 2,
   "alerts_sent": 0,
-  "alerts": []
+  "alerts": [
+    {
+      "type": "WHALE",
+      "symbol": "TERAFAB",
+      "vol_ratio": 15.78,
+      "score": 30
+    },
+    {
+      "type": "WHALE",
+      "symbol": "PIZZA",
+      "vol_ratio": 7.32,
+      "score": 20
+    }
+  ]
 }
