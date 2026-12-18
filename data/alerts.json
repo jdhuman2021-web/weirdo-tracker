@@ -1,12 +1,18 @@
 {
-  "timestamp": "2026-12-18T19:32:41.555390",
-  "total_alerts": 1,
+  "timestamp": "2026-12-18T23:04:17.750453",
+  "total_alerts": 2,
   "alerts_sent": 0,
   "alerts": [
     {
       "type": "WHALE",
-      "symbol": "TERAFAB",
-      "vol_ratio": 9.82,
+      "symbol": "Buttcoin",
+      "vol_ratio": 6.31,
+      "score": 55
+    },
+    {
+      "type": "WHALE",
+      "symbol": "PIZZA",
+      "vol_ratio": 11.14,
       "score": 30
     }
   ]
