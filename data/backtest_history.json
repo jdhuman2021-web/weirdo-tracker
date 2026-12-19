@@ -1,231 +1,6 @@
 {
   "snapshots": [
     {
-      "timestamp": "2026-11-19T01:07:21.932552",
-      "tokens": [
-        {
-          "symbol": "HODL",
-          "address": "Hh3oTaqDCKKfdBgsQEvxp9sUwyNf8x9qmKqEMLBWpump",
-          "score": 55,
-          "signal": "SPECULATIVE",
-          "price_usd": 0.01719,
-          "market_cap": 2129469.0,
-          "volume_24h": 2224.68,
-          "liquidity_usd": 408783.39,
-          "price_change_24h": 15.51
-        },
-        {
-          "symbol": "MAX",
-          "address": "32CdQdBUxbCsLy5AUHWmyidfwhgGUr9N573NBUrDpump",
-          "score": 55,
-          "signal": "SPECULATIVE",
-          "price_usd": 0.0001904,
-          "market_cap": 190365.0,
-          "volume_24h": 9112.62,
-          "liquidity_usd": 74520.2,
-          "price_change_24h": -1.74
-        },
-        {
-          "symbol": "NOTHING",
-          "address": "F7pB3ZdfBnyFw2LRHydWEn9BmhEa5XihXLjhySFRpump",
-          "score": 40,
-          "signal": "WATCH",
-          "price_usd": 0.0001302,
-          "market_cap": 130206.0,
-          "volume_24h": 3029.72,
-          "liquidity_usd": 58413.32,
-          "price_change_24h": -8.93
-        },
-        {
-          "symbol": "Optimistic",
-          "address": "2pjcq9k2X5oSArNKiVeQ2ENB63eJt8pwCabciGQGpump",
-          "score": 38,
-          "signal": "WATCH",
-          "price_usd": 1.635e-05,
-          "market_cap": 16323.0,
-          "volume_24h": 5097.51,
-          "liquidity_usd": 14768.31,
-          "price_change_24h": -22.99
-        },
-        {
-          "symbol": "GOYIM",
-          "address": "9S8edqWxoWz5LYLnxWUmWBJnePg35WfdYQp7HQkUpump",
-          "score": 33,
-          "signal": "WATCH",
-          "price_usd": 2.84e-05,
-          "market_cap": 28399.0,
-          "volume_24h": 2.34,
-          "liquidity_usd": 26171.77,
-          "price_change_24h": -1.17
-        },
-        {
-          "symbol": "snowball",
-          "address": "Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump",
-          "score": 31,
-          "signal": "WATCH",
-          "price_usd": 6.597e-05,
-          "market_cap": 62013.0,
-          "volume_24h": 76.53,
-          "liquidity_usd": 45382.28,
-          "price_change_24h": -1.62
-        },
-        {
-          "symbol": "testicle",
-          "address": "4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump",
-          "score": 30,
-          "signal": "WATCH",
-          "price_usd": 0.0001081,
-          "market_cap": 108133.0,
-          "volume_24h": 2798.4,
-          "liquidity_usd": 75584.68,
-          "price_change_24h": -3.05
-        },
-        {
-          "symbol": "Lobstar",
-          "address": "AVF9F4C4j8b1Kh4BmNHqybDaHgnZpJ7W7yLvL7hUpump",
-          "score": 28,
-          "signal": "AVOID",
-          "price_usd": 4.03e-05,
-          "market_cap": 40286.0,
-          "volume_24h": 103.37,
-          "liquidity_usd": 37300.1,
-          "price_change_24h": -1.87
-        },
-        {
-          "symbol": "dapang",
-          "address": "CpP36fvZmbcDUH9tQihQZTcvH2ApwRzHh2pPojyWpump",
-          "score": 27,
-          "signal": "AVOID",
-          "price_usd": 3.035e-06,
-          "market_cap": 3019.0,
-          "volume_24h": 151.46,
-          "liquidity_usd": 4910.66,
-          "price_change_24h": 1.55
-        },
-        {
-          "symbol": "VIBECOIN",
-          "address": "AZbem4s8iLJE5eniDZJ7c8q1ahbfMwWgCA8TxVW2tDUB",
-          "score": 27,
-          "signal": "AVOID",
-          "price_usd": 0.001589,
-          "market_cap": 1588444.0,
-          "volume_24h": 1726.89,
-          "liquidity_usd": 93689.68,
-          "price_change_24h": 3.16
-        },
-        {
-          "symbol": "TERAFAB",
-          "address": "EncFm8nRh1VBwcRmGugTUzoGsC1n2srWesKDkiMAYWLt",
-          "score": 26,
-          "signal": "AVOID",
-          "price_usd": 6.062e-05,
-          "market_cap": 60603.0,
-          "volume_24h": 4487.2,
-          "liquidity_usd": 28348.53,
-          "price_change_24h": -2.98
-        },
-        {
-          "symbol": "PUNCH",
-          "address": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
-          "score": 25,
-          "signal": "AVOID",
-          "price_usd": 0.000209,
-          "market_cap": 208963.0,
-          "volume_24h": 22002.08,
-          "liquidity_usd": 102505.6,
-          "price_change_24h": -10.84
-        },
-        {
-          "symbol": "Buttcoin",
-          "address": "Cm6fNnMk7NfzStP9CZpsQA2v3jjzbcYGAxdJySmHpump",
-          "score": 25,
-          "signal": "AVOID",
-          "price_usd": 0.004867,
-          "market_cap": 4865854.0,
-          "volume_24h": 75297.8,
-          "liquidity_usd": 470429.67,
-          "price_change_24h": -6.11
-        },
-        {
-          "symbol": "TripleT",
-          "address": "J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump",
-          "score": 25,
-          "signal": "AVOID",
-          "price_usd": 0.001766,
-          "market_cap": 1766753.0,
-          "volume_24h": 101639.96,
-          "liquidity_usd": 259623.35,
-          "price_change_24h": -11.06
-        },
-        {
-          "symbol": "CHIBI",
-          "address": "2TpMjYXnrgxoeVCq2i6EAR8vNWqe5MNvHCz3bENNpump",
-          "score": 25,
-          "signal": "AVOID",
-          "price_usd": 1.529e-05,
-          "market_cap": 15285.0,
-          "volume_24h": 60.68,
-          "liquidity_usd": 14983.19,
-          "price_change_24h": -3.04
-        },
-        {
-          "symbol": "Jellybean",
-          "address": "412zDygnwP9DzitnQVgRKUFFTDmrYScFch6P2k39pump",
-          "score": 20,
-          "signal": "AVOID",
-          "price_usd": 2.174e-05,
-          "market_cap": 21647.0,
-          "volume_24h": 220.83,
-          "liquidity_usd": 21652.13,
-          "price_change_24h": -3.22
-        },
-        {
-          "symbol": "PIZZA",
-          "address": "G9ivB7K41a4G8m1k4QdxxN4L5eGKL7Mr12S26B85pump",
-          "score": 20,
-          "signal": "AVOID",
-          "price_usd": 1.844e-05,
-          "market_cap": 18070.0,
-          "volume_24h": 2.22,
-          "liquidity_usd": 15175.99,
-          "price_change_24h": -4.25
-        },
-        {
-          "symbol": "Rosie",
-          "address": "9QSjVAg5rDfBZPhvKwZcB63St3r6bqohP3Adurkjpump",
-          "score": 20,
-          "signal": "AVOID",
-          "price_usd": 2.041e-05,
-          "market_cap": 20414.0,
-          "volume_24h": 566.34,
-          "liquidity_usd": 17643.05,
-          "price_change_24h": -8.4
-        },
-        {
-          "symbol": "JUICE",
-          "address": "2LzLh5pHg3nDQz6goTLAvDXfDbSBgAR8qem3bdXdpump",
-          "score": 15,
-          "signal": "AVOID",
-          "price_usd": 7.534e-06,
-          "market_cap": 7209.0,
-          "volume_24h": 3.76,
-          "liquidity_usd": 9413.25,
-          "price_change_24h": -3.77
-        },
-        {
-          "symbol": "Lockdown",
-          "address": "57wDExcxN6hAtYgcXoAXqSxrdCMwY4HNioWNM1Mtpump",
-          "score": 15,
-          "signal": "AVOID",
-          "price_usd": 2.17e-06,
-          "market_cap": 2160.0,
-          "volume_24h": 6.09,
-          "liquidity_usd": 3713.52,
-          "price_change_24h": -1.61
-        }
-      ]
-    },
-    {
       "timestamp": "2026-11-19T09:11:49.492079",
       "tokens": [
         {
@@ -16954,6 +16729,220 @@
           "volume_24h": 389.47,
           "liquidity_usd": 9603.99,
           "price_change_24h": -6.97
+        }
+      ]
+    },
+    {
+      "timestamp": "2026-12-19T02:02:32.687213",
+      "tokens": [
+        {
+          "symbol": "MAX",
+          "address": "32CdQdBUxbCsLy5AUHWmyidfwhgGUr9N573NBUrDpump",
+          "score": 60,
+          "signal": "BUY",
+          "price_usd": 0.0001559,
+          "market_cap": 155840.0,
+          "volume_24h": 5215.53,
+          "liquidity_usd": 61217.79,
+          "price_change_24h": -1.74
+        },
+        {
+          "symbol": "HODL",
+          "address": "Hh3oTaqDCKKfdBgsQEvxp9sUwyNf8x9qmKqEMLBWpump",
+          "score": 48,
+          "signal": "SPECULATIVE",
+          "price_usd": 0.06156,
+          "market_cap": 7622302.0,
+          "volume_24h": 269.88,
+          "liquidity_usd": 1144397.9,
+          "price_change_24h": -22.6
+        },
+        {
+          "symbol": "VIBECOIN",
+          "address": "AZbem4s8iLJE5eniDZJ7c8q1ahbfMwWgCA8TxVW2tDUB",
+          "score": 47,
+          "signal": "SPECULATIVE",
+          "price_usd": 0.00097,
+          "market_cap": 969699.0,
+          "volume_24h": 9396.32,
+          "liquidity_usd": 65768.16,
+          "price_change_24h": -12.75
+        },
+        {
+          "symbol": "Buttcoin",
+          "address": "Cm6fNnMk7NfzStP9CZpsQA2v3jjzbcYGAxdJySmHpump",
+          "score": 45,
+          "signal": "SPECULATIVE",
+          "price_usd": 0.005728,
+          "market_cap": 5727451.0,
+          "volume_24h": 73245.96,
+          "liquidity_usd": 467368.29,
+          "price_change_24h": 0.71
+        },
+        {
+          "symbol": "PUNCH",
+          "address": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+          "score": 40,
+          "signal": "WATCH",
+          "price_usd": 0.001206,
+          "market_cap": 1206521.0,
+          "volume_24h": 689673.53,
+          "liquidity_usd": 254188.62,
+          "price_change_24h": 54.95
+        },
+        {
+          "symbol": "testicle",
+          "address": "4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump",
+          "score": 35,
+          "signal": "WATCH",
+          "price_usd": 0.0001524,
+          "market_cap": 152451.0,
+          "volume_24h": 8012.71,
+          "liquidity_usd": 81416.72,
+          "price_change_24h": 7.61
+        },
+        {
+          "symbol": "NOTHING",
+          "address": "F7pB3ZdfBnyFw2LRHydWEn9BmhEa5XihXLjhySFRpump",
+          "score": 31,
+          "signal": "WATCH",
+          "price_usd": 0.0001099,
+          "market_cap": 109956.0,
+          "volume_24h": 2781.0,
+          "liquidity_usd": 48485.87,
+          "price_change_24h": 14.85
+        },
+        {
+          "symbol": "Lobstar",
+          "address": "AVF9F4C4j8b1Kh4BmNHqybDaHgnZpJ7W7yLvL7hUpump",
+          "score": 31,
+          "signal": "WATCH",
+          "price_usd": 5.702e-05,
+          "market_cap": 56992.0,
+          "volume_24h": 1088.25,
+          "liquidity_usd": 39935.67,
+          "price_change_24h": 14.43
+        },
+        {
+          "symbol": "PIZZA",
+          "address": "G9ivB7K41a4G8m1k4QdxxN4L5eGKL7Mr12S26B85pump",
+          "score": 30,
+          "signal": "WATCH",
+          "price_usd": 2.258e-05,
+          "market_cap": 22123.0,
+          "volume_24h": 647.04,
+          "liquidity_usd": 15103.37,
+          "price_change_24h": 11.38
+        },
+        {
+          "symbol": "TripleT",
+          "address": "J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump",
+          "score": 30,
+          "signal": "WATCH",
+          "price_usd": 0.002101,
+          "market_cap": 2100973.0,
+          "volume_24h": 57779.99,
+          "liquidity_usd": 260930.73,
+          "price_change_24h": 10.29
+        },
+        {
+          "symbol": "snowball",
+          "address": "Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump",
+          "score": 27,
+          "signal": "AVOID",
+          "price_usd": 0.0002656,
+          "market_cap": 249660.0,
+          "volume_24h": 23818.99,
+          "liquidity_usd": 84287.79,
+          "price_change_24h": 6.05
+        },
+        {
+          "symbol": "Jellybean",
+          "address": "412zDygnwP9DzitnQVgRKUFFTDmrYScFch6P2k39pump",
+          "score": 25,
+          "signal": "AVOID",
+          "price_usd": 1.242e-05,
+          "market_cap": 12376.0,
+          "volume_24h": 132.42,
+          "liquidity_usd": 14479.92,
+          "price_change_24h": 5.86
+        },
+        {
+          "symbol": "GOYIM",
+          "address": "9S8edqWxoWz5LYLnxWUmWBJnePg35WfdYQp7HQkUpump",
+          "score": 25,
+          "signal": "AVOID",
+          "price_usd": 3.109e-05,
+          "market_cap": 31095.0,
+          "volume_24h": 40.12,
+          "liquidity_usd": 24280.19,
+          "price_change_24h": 4.1
+        },
+        {
+          "symbol": "CHIBI",
+          "address": "2TpMjYXnrgxoeVCq2i6EAR8vNWqe5MNvHCz3bENNpump",
+          "score": 25,
+          "signal": "AVOID",
+          "price_usd": 1.489e-05,
+          "market_cap": 14893.0,
+          "volume_24h": 79.16,
+          "liquidity_usd": 13148.82,
+          "price_change_24h": 4.28
+        },
+        {
+          "symbol": "TERAFAB",
+          "address": "EncFm8nRh1VBwcRmGugTUzoGsC1n2srWesKDkiMAYWLt",
+          "score": 25,
+          "signal": "AVOID",
+          "price_usd": 4.343e-05,
+          "market_cap": 43424.0,
+          "volume_24h": 1894.83,
+          "liquidity_usd": 21364.66,
+          "price_change_24h": 10.84
+        },
+        {
+          "symbol": "7",
+          "address": "84cAEWqiDsV5xXh6CB69Hi3HcnumBbdjH4THfyorpump",
+          "score": 25,
+          "signal": "AVOID",
+          "price_usd": 3.24e-06,
+          "market_cap": 3237.0,
+          "volume_24h": 2.38,
+          "liquidity_usd": 5188.46,
+          "price_change_24h": 2.68
+        },
+        {
+          "symbol": "Rosie",
+          "address": "9QSjVAg5rDfBZPhvKwZcB63St3r6bqohP3Adurkjpump",
+          "score": 20,
+          "signal": "AVOID",
+          "price_usd": 2.049e-05,
+          "market_cap": 20494.0,
+          "volume_24h": 360.8,
+          "liquidity_usd": 15924.14,
+          "price_change_24h": -1.8
+        },
+        {
+          "symbol": "Optimistic",
+          "address": "2pjcq9k2X5oSArNKiVeQ2ENB63eJt8pwCabciGQGpump",
+          "score": 10,
+          "signal": "AVOID",
+          "price_usd": 9.228e-06,
+          "market_cap": 9211.0,
+          "volume_24h": 281.89,
+          "liquidity_usd": 10020.12,
+          "price_change_24h": 4.76
+        },
+        {
+          "symbol": "Momo-chan",
+          "address": "3zomtMhRRsBpLZeJLS86fgueXE7xAhoN8dnymNh8pump",
+          "score": 5,
+          "signal": "AVOID",
+          "price_usd": 4.557e-06,
+          "market_cap": 4555.0,
+          "volume_24h": 731.1,
+          "liquidity_usd": 5936.36,
+          "price_change_24h": 15.92
         }
       ]
     }
