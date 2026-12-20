@@ -1,6 +1,25 @@
 {
-  "timestamp": "2026-12-20T00:32:33.366993",
-  "total_alerts": 0,
+  "timestamp": "2026-12-20T05:35:21.763437",
+  "total_alerts": 3,
   "alerts_sent": 0,
-  "alerts": []
+  "alerts": [
+    {
+      "type": "WHALE",
+      "symbol": "Buttcoin",
+      "vol_ratio": 3.98,
+      "score": 60
+    },
+    {
+      "type": "WHALE",
+      "symbol": "Lobstar",
+      "vol_ratio": 4.57,
+      "score": 31
+    },
+    {
+      "type": "WHALE",
+      "symbol": "dapang",
+      "vol_ratio": 11.8,
+      "score": 27
+    }
+  ]
 }
