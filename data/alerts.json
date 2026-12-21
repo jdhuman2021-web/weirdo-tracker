@@ -1,6 +1,25 @@
 {
-  "timestamp": "2026-12-20T23:50:11.049215",
-  "total_alerts": 0,
+  "timestamp": "2026-12-21T04:02:42.593321",
+  "total_alerts": 3,
   "alerts_sent": 0,
-  "alerts": []
+  "alerts": [
+    {
+      "type": "WHALE",
+      "symbol": "MAX",
+      "vol_ratio": 4.62,
+      "score": 60
+    },
+    {
+      "type": "WHALE",
+      "symbol": "Momo-chan",
+      "vol_ratio": 23.81,
+      "score": 20
+    },
+    {
+      "type": "WHALE",
+      "symbol": "Optimistic",
+      "vol_ratio": 3.09,
+      "score": 15
+    }
+  ]
 }
