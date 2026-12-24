@@ -1,18 +1,24 @@
 {
-  "timestamp": "2026-12-23T22:05:17.388866",
-  "total_alerts": 2,
+  "timestamp": "2026-12-24T02:55:30.955084",
+  "total_alerts": 3,
   "alerts_sent": 0,
   "alerts": [
     {
       "type": "WHALE",
-      "symbol": "NOTHING",
-      "vol_ratio": 5.24,
-      "score": 31
+      "symbol": "Buttcoin",
+      "vol_ratio": 4.2,
+      "score": 55
     },
     {
       "type": "WHALE",
-      "symbol": "Rosie",
-      "vol_ratio": 8.75,
+      "symbol": "Optimistic",
+      "vol_ratio": 4.04,
+      "score": 33
+    },
+    {
+      "type": "WHALE",
+      "symbol": "TERAFAB",
+      "vol_ratio": 3.61,
       "score": 25
     }
   ]
