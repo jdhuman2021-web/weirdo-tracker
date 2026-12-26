@@ -1,6 +1,19 @@
 {
-  "timestamp": "2026-12-26T02:33:55.925349",
-  "total_alerts": 0,
+  "timestamp": "2026-12-26T09:01:38.063142",
+  "total_alerts": 2,
   "alerts_sent": 0,
-  "alerts": []
+  "alerts": [
+    {
+      "type": "WHALE",
+      "symbol": "testicle",
+      "vol_ratio": 3.01,
+      "score": 50
+    },
+    {
+      "type": "WHALE",
+      "symbol": "Rosie",
+      "vol_ratio": 13.14,
+      "score": 30
+    }
+  ]
 }
