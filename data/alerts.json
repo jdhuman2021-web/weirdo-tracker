@@ -1,6 +1,19 @@
 {
-  "timestamp": "2026-12-27T16:51:20.180765",
-  "total_alerts": 0,
+  "timestamp": "2026-12-27T21:18:40.095171",
+  "total_alerts": 2,
   "alerts_sent": 0,
-  "alerts": []
+  "alerts": [
+    {
+      "type": "WHALE",
+      "symbol": "CHIBI",
+      "vol_ratio": 6.74,
+      "score": 30
+    },
+    {
+      "type": "WHALE",
+      "symbol": "TERAFAB",
+      "vol_ratio": 21.42,
+      "score": 30
+    }
+  ]
 }
