@@ -1,19 +1,25 @@
 {
-  "timestamp": "2026-12-28T01:32:19.847401",
-  "total_alerts": 2,
+  "timestamp": "2026-12-28T08:47:16.300000",
+  "total_alerts": 3,
   "alerts_sent": 0,
   "alerts": [
     {
       "type": "WHALE",
-      "symbol": "MAX",
-      "vol_ratio": 11.75,
-      "score": 57
+      "symbol": "Buttcoin",
+      "vol_ratio": 4.75,
+      "score": 50
     },
     {
       "type": "WHALE",
-      "symbol": "PUNCH",
-      "vol_ratio": 3.56,
-      "score": 50
+      "symbol": "Lobstar",
+      "vol_ratio": 3.21,
+      "score": 28
+    },
+    {
+      "type": "WHALE",
+      "symbol": "TERAFAB",
+      "vol_ratio": 4.39,
+      "score": 20
     }
   ]
 }
