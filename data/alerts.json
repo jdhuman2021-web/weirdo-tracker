@@ -1,6 +1,25 @@
 {
-  "timestamp": "2026-12-31T08:23:14.213925",
-  "total_alerts": 0,
+  "timestamp": "2026-12-31T16:42:00.870436",
+  "total_alerts": 3,
   "alerts_sent": 0,
-  "alerts": []
+  "alerts": [
+    {
+      "type": "WHALE",
+      "symbol": "PUNCH",
+      "vol_ratio": 3.08,
+      "score": 63
+    },
+    {
+      "type": "WHALE",
+      "symbol": "testicle",
+      "vol_ratio": 9.23,
+      "score": 60
+    },
+    {
+      "type": "WHALE",
+      "symbol": "Buttcoin",
+      "vol_ratio": 3.29,
+      "score": 50
+    }
+  ]
 }
